@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:board_link/DashBoardScreen.dart';
+import 'package:board_link/features/DashBoardScreen.dart';
 import 'package:material_ui/material_ui.dart';
 
 
