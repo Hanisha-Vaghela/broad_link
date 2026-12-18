@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91286489939",
+    "project_id": "boardlink-ddb06",
+    "storage_bucket": "boardlink-ddb06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91286489939:android:ef0b78a1ac56979e456fa6",
+        "android_client_info": {
+          "package_name": "com.example.board_link"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0Mo7C6nPDrwSfTb41G8CLWQUy7tzFqDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
